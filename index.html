@@ -1,44 +1,123 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Minhas Receitas</title>
-  </head>
-  <body>
-    <h1>Receitas Fáceis</h1>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo Completo em HTML e CSS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
 
-    <p>Sou apaixonado por cozinhar e hoje vou compartilhar algumas das minhas receitas favoritas. 
-    <strong>Todas são simples</strong> e <em>muito saborosas</em>!</p>
+    h1 {
+      margin-top: 40px;
+      margin-bottom: 20px;
+      color: #333;
+    }
 
-    <hr>
+    table {
+      width: 60%;
+      margin: 0 auto 40px auto;
+      border-collapse: collapse;
+    }
 
-    <h2>Receita 1 – Bolo de Caneca</h2>
-    <ul>
-      <li>4 colheres de sopa de farinha de trigo</li>
-      <li>4 colheres de sopa de açúcar</li>
-      <li>2 colheres de sopa de chocolate em pó</li>
-      <li>1 ovo</li>
-      <li>3 colheres de sopa de leite</li>
-      <li>3 colheres de sopa de óleo</li>
-    </ul>
+    th, td {
+      border: 1px solid #333;
+      padding: 10px;
+      text-align: center;
+    }
 
-    <p>Modo de preparo: Misture tudo em uma caneca e leve ao micro-ondas por 3 minutos.</p>
+    thead {
+      background-color: #f2f2f2;
+      font-weight: bold;
+    }
 
-    <h2>Receita 2 – Suco Refrescante</h2>
-    <ul>
-      <li>1 copo de água gelada</li>
-      <li>Suco de 1 limão</li>
-      <li>Açúcar a gosto</li>
-    </ul>
+    tfoot {
+      background-color: #e6e6e6;
+      font-weight: bold;
+    }
 
-    <p>Modo de preparo: Misture tudo e sirva imediatamente.</p>
+    img, video, audio, picture {
+      margin: 15px 0;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
 
-    <hr>
+    hr {
+      margin: 40px 0;
+    }
+  </style>
+</head>
+<body>
 
-    <h2>Mais receitas</h2>
-    <p>Quer aprender mais? Acesse 
-      <a href="https://www.tudogostoso.com.br" target="_blank">Tudo Gostoso</a>
-    </p>
+  <h1>Exemplo de Tabela</h1>
 
-    <p><small>Página criada na primeira aula de HTML.</small></p>
-  </body>
+  <table>
+    <thead>
+      <tr>
+        <th>Produto</th>
+        <th>Preço Unitário</th>
+        <th>Quantidade</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Notebook X</td>
+        <td>R$ 3.500,00</td>
+        <td>1</td>
+        <td>R$ 3.500,00</td>
+      </tr>
+      <tr>
+        <td>Mouse Gamer</td>
+        <td>R$ 150,00</td>
+        <td>2</td>
+        <td>R$ 300,00</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total Geral:</td>
+        <td>R$ 3.800,00</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <hr>
+
+  <h1>Exemplo de Imagem</h1>
+
+  <!-- Imagem simples com atributos -->
+  <img src="notebook.jpg" alt="Imagem de um Notebook" width="300" height="200">
+
+  <!-- Imagem com srcset e picture -->
+  <picture>
+    <source srcset="notebook-grande.jpg" media="(min-width: 800px)">
+    <source srcset="notebook-medio.jpg" media="(min-width: 500px)">
+    <img src="notebook-pequeno.jpg" alt="Notebook em diferentes tamanhos" width="300" height="200">
+  </picture>
+
+  <hr>
+
+  <h1>Exemplo de Áudio</h1>
+
+  <!-- Áudio com controles -->
+  <audio src="musica.mp3" controls></audio>
+
+  <!-- Áudio que toca automaticamente, em loop e mudo -->
+  <audio src="musica.mp3" controls autoplay loop muted></audio>
+
+  <hr>
+
+  <h1>Exemplo de Vídeo</h1>
+
+  <!-- Vídeo com poster (imagem de capa) -->
+  <video src="video.mp4" width="400" height="250" controls poster="capa.jpg"></video>
+
+  <!-- Vídeo automático, em loop e mudo -->
+  <video src="video.mp4" width="400" height="250" autoplay loop muted></video>
+
+</body>
 </html>
